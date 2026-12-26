@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1710 860" width="1710" height="860">
+<rect x="0" y="0" width="1710" height="860" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.7"/>
+<rect x="14" y="12" width="845" height="442" rx="15" fill="#F1F6FC" stroke="none" stroke-width="1.7"/>
+<text x="167" y="58" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="700" fill="#315B99">(a)  双分支预测</text>
+<polyline points="307,48 832,48" fill="none" stroke="#315B99" stroke-width="1.3" stroke-dasharray="none"/>
+<rect x="887" y="12" width="808" height="442" rx="15" fill="#EDF8F5" stroke="none" stroke-width="1.7"/>
+<text x="1040" y="58" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="700" fill="#137770">(b)  分布偏移校正</text>
+<polyline points="1180,48 1668,48" fill="none" stroke="#137770" stroke-width="1.3" stroke-dasharray="none"/>
+<rect x="14" y="482" width="1160" height="364" rx="15" fill="#F7F4FB" stroke="none" stroke-width="1.7"/>
+<text x="167" y="528" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="700" fill="#725093">(c)  离线语义增强</text>
+<polyline points="307,518 1147,518" fill="none" stroke="#725093" stroke-width="1.3" stroke-dasharray="none"/>
+<rect x="1202" y="482" width="493" height="364" rx="15" fill="#FEF6ED" stroke="none" stroke-width="1.7"/>
+<text x="1518" y="528" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="700" fill="#A44D24">(d)  融合与排序</text>
+<text x="109" y="111" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#315B99">输入症状集合</text>
+<rect x="30" y="130" width="157" height="152" rx="7" fill="#FFFFFF" stroke="#98B3D5" stroke-width="1.7"/>
+<text x="83" y="161" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#172D46">食欲不振</text>
+<text x="159" y="161" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#315B99">22</text>
+<polyline points="40,180 177,180" fill="none" stroke="#D1DEEE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="83" y="211" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#172D46">呕吐</text>
+<text x="159" y="211" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#315B99">31</text>
+<polyline points="40,230 177,230" fill="none" stroke="#D1DEEE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="83" y="261" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#172D46">腹泻</text>
+<text x="159" y="261" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#315B99">96</text>
+<polyline points="131,138 131,274" fill="none" stroke="#D1DEEE" stroke-width="1.4" stroke-dasharray="none"/>
+<polyline points="109,282 109,314" fill="none" stroke="#40556B" stroke-width="2.6" stroke-dasharray="none"/>
+<polygon points="109,314 103.29135365716601,301.2167548356277 114.70864634283399,301.2167548356277" fill="#40556B"/>
+<text x="109" y="341" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#315B99">[22, 31, 96]</text>
+<text x="109" y="382" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#40556B">390 维多热编码</text>
+<polyline points="184,333 211,333 211,150 235,150" fill="none" stroke="#40556B" stroke-width="2.6" stroke-dasharray="none"/>
+<polygon points="235,150 222.21675483562768,155.708646342834 222.21675483562768,144.291353657166" fill="#40556B"/>
+<polyline points="211,333 235,333" fill="none" stroke="#40556B" stroke-width="2.6" stroke-dasharray="none"/>
+<polygon points="235,333 222.21675483562768,338.70864634283396 222.21675483562768,327.29135365716604" fill="#40556B"/>
+<circle cx="211" cy="333" r="4" fill="#40556B" stroke="#40556B" stroke-width="2"/>
+<polyline points="261,131 306,105" fill="none" stroke="#7297C8" stroke-width="3" stroke-dasharray="none"/>
+<polyline points="261,131 297,173" fill="none" stroke="#7297C8" stroke-width="3" stroke-dasharray="none"/>
+<polyline points="261,131 251,184" fill="none" stroke="#7297C8" stroke-width="3" stroke-dasharray="none"/>
+<polyline points="306,105 347,145" fill="none" stroke="#7297C8" stroke-width="3" stroke-dasharray="none"/>
+<polyline points="306,105 297,173" fill="none" stroke="#7297C8" stroke-width="3" stroke-dasharray="none"/>
+<polyline points="347,145 297,173" fill="none" stroke="#7297C8" stroke-width="3" stroke-dasharray="none"/>
+<polyline points="297,173 251,184" fill="none" stroke="#7297C8" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="261" cy="131" r="11" fill="#B6CFF2" stroke="#315B99" stroke-width="2"/>
+<circle cx="306" cy="105" r="11" fill="#4F82BE" stroke="#315B99" stroke-width="2"/>
+<circle cx="347" cy="145" r="11" fill="#DCE8FA" stroke="#315B99" stroke-width="2"/>
+<circle cx="297" cy="173" r="11" fill="#799FCF" stroke="#315B99" stroke-width="2"/>
+<circle cx="251" cy="184" r="11" fill="#315B99" stroke="#315B99" stroke-width="2"/>
+<text x="461" y="131" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#315B99">统计分支</text>
+<text x="461" y="166" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#172D46">岭回归 · 近邻核</text>
+<text x="461" y="196" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#172D46">EASE 共现图</text>
+<polyline points="252,293 299,303" fill="none" stroke="#96ADCE" stroke-width="1.7" stroke-dasharray="none"/>
+<polyline points="252,293 299,338" fill="none" stroke="#96ADCE" stroke-width="1.7" stroke-dasharray="none"/>
+<polyline points="252,293 299,373" fill="none" stroke="#96ADCE" stroke-width="1.7" stroke-dasharray="none"/>
+<polyline points="252,323 299,303" fill="none" stroke="#96ADCE" stroke-width="1.7" stroke-dasharray="none"/>
+<polyline points="252,323 299,338" fill="none" stroke="#96ADCE" stroke-width="1.7" stroke-dasharray="none"/>
+<polyline points="252,323 299,373" fill="none" stroke="#96ADCE" stroke-width="1.7" stroke-dasharray="none"/>
+<polyline points="252,353 299,303" fill="none" stroke="#96ADCE" stroke-width="1.7" stroke-dasharray="none"/>
+<polyline points="252,353 299,338" fill="none" stroke="#96ADCE" stroke-width="1.7" stroke-dasharray="none"/>
+<polyline points="252,353 299,373" fill="none" stroke="#96ADCE" stroke-width="1.7" stroke-dasharray="none"/>
+<polyline points="252,383 299,303" fill="none" stroke="#96ADCE" stroke-width="1.7" stroke-dasharray="none"/>
+<polyline points="252,383 299,338" fill="none" stroke="#96ADCE" stroke-width="1.7" stroke-dasharray="none"/>
+<polyline points="252,383 299,373" fill="none" stroke="#96ADCE" stroke-width="1.7" stroke-dasharray="none"/>
+<polyline points="299,303 346,318" fill="none" stroke="#96ADCE" stroke-width="1.7" stroke-dasharray="none"/>
+<polyline points="299,303 346,358" fill="none" stroke="#96ADCE" stroke-width="1.7" stroke-dasharray="none"/>
+<polyline points="299,338 346,318" fill="none" stroke="#96ADCE" stroke-width="1.7" stroke-dasharray="none"/>
+<polyline points="299,338 346,358" fill="none" stroke="#96ADCE" stroke-width="1.7" stroke-dasharray="none"/>
+<polyline points="299,373 346,318" fill="none" stroke="#96ADCE" stroke-width="1.7" stroke-dasharray="none"/>
+<polyline points="299,373 346,358" fill="none" stroke="#96ADCE" stroke-width="1.7" stroke-dasharray="none"/>
+<circle cx="252" cy="293" r="9" fill="#4F82BE" stroke="#315B99" stroke-width="2"/>
+<circle cx="252" cy="323" r="9" fill="#4F82BE" stroke="#315B99" stroke-width="2"/>
+<circle cx="252" cy="353" r="9" fill="#4F82BE" stroke="#315B99" stroke-width="2"/>
+<circle cx="252" cy="383" r="9" fill="#4F82BE" stroke="#315B99" stroke-width="2"/>
+<circle cx="299" cy="303" r="9" fill="#DCE8FA" stroke="#315B99" stroke-width="2"/>
+<circle cx="299" cy="338" r="9" fill="#DCE8FA" stroke="#315B99" stroke-width="2"/>
+<circle cx="299" cy="373" r="9" fill="#DCE8FA" stroke="#315B99" stroke-width="2"/>
+<circle cx="346" cy="318" r="9" fill="#799FCF" stroke="#315B99" stroke-width="2"/>
+<circle cx="346" cy="358" r="9" fill="#799FCF" stroke="#315B99" stroke-width="2"/>
+<text x="461" y="316" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#315B99">集合神经网络</text>
+<text x="461" y="351" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#172D46">症状嵌入</text>
+<text x="461" y="381" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#172D46">注意力 / 方差池化</text>
+<polyline points="561,150 619,150 619,218" fill="none" stroke="#40556B" stroke-width="2.6" stroke-dasharray="none"/>
+<polygon points="619,218 613.291353657166,205.21675483562768 624.708646342834,205.21675483562768" fill="#40556B"/>
+<polyline points="561,337 619,337 619,270" fill="none" stroke="#40556B" stroke-width="2.6" stroke-dasharray="none"/>
+<polygon points="619,270 624.708646342834,282.7832451643723 613.291353657166,282.7832451643723" fill="#40556B"/>
+<circle cx="619" cy="244" r="25" fill="#FFFFFF" stroke="#315B99" stroke-width="2"/>
+<text x="619" y="255" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="34" font-weight="700" fill="#315B99">+</text>
+<text x="685" y="134" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" fill="#315B99">单症状 0.6</text>
+<text x="685" y="163" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" fill="#315B99">多症状 0.4</text>
+<text x="685" y="335" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" fill="#315B99">单症状 0.4</text>
+<text x="685" y="364" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" fill="#315B99">多症状 0.6</text>
+<polyline points="644,244 701,244" fill="none" stroke="#40556B" stroke-width="2.6" stroke-dasharray="none"/>
+<polygon points="701,244 688.2167548356277,249.708646342834 688.2167548356277,238.291353657166" fill="#40556B"/>
+<rect x="702" y="190" width="128" height="108" rx="8" fill="#DDEBFB" stroke="#315B99" stroke-width="1.7"/>
+<text x="766" y="223" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#315B99">风格校正</text>
+<text x="766" y="253" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#315B99">笔画先验</text>
+<text x="766" y="283" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#315B99">主题增强</text>
+<polyline points="830,244 896,244" fill="none" stroke="#40556B" stroke-width="2.6" stroke-dasharray="none"/>
+<polygon points="896,244 883.2167548356277,249.708646342834 883.2167548356277,238.291353657166" fill="#40556B"/>
+<circle cx="923" cy="244" r="26" fill="#315B99" stroke="#315B99" stroke-width="2"/>
+<text x="923" y="255" fill="#FFFFFF" font-family="Times New Roman" font-style="italic" font-size="35" text-anchor="middle">B</text>
+<text x="924" y="299" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#315B99">原分数</text>
+<rect x="919.0" y="82" width="262" height="94" rx="8" fill="#FFFFFF" stroke="#137770" stroke-width="1.7"/>
+<text x="1050" y="123" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#137770">无标签症状分布</text>
+<text x="1050" y="157" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#40556B">训练集与待预测批次</text>
+<polyline points="1181,129 1240,129" fill="none" stroke="#40556B" stroke-width="2.6" stroke-dasharray="none"/>
+<polygon points="1240,129 1227.2167548356276,134.708646342834 1227.2167548356276,123.29135365716601" fill="#40556B"/>
+<text x="1210" y="108" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" fill="#137770">估计</text>
+<circle cx="1267" cy="129" r="26" fill="#137770" stroke="#137770" stroke-width="2"/>
+<text x="1267" y="140" fill="#FFFFFF" font-family="Times New Roman" font-style="italic" font-size="35" text-anchor="middle">g</text>
+<text x="1399" y="137" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#137770">偏移概率</text>
+<polyline points="1267,155 1267,196 1166,196 1166,224" fill="none" stroke="#137770" stroke-width="2.6" stroke-dasharray="8 6"/>
+<polygon points="1166,224 1160.291353657166,211.21675483562768 1171.708646342834,211.21675483562768" fill="#137770"/>
+<polyline points="949,244 995,244 995,271 1043,271" fill="none" stroke="#40556B" stroke-width="2.6" stroke-dasharray="none"/>
+<polygon points="1043,271 1030.2167548356276,276.70864634283396 1030.2167548356276,265.29135365716604" fill="#40556B"/>
+<circle cx="995" cy="271" r="4" fill="#40556B" stroke="#40556B" stroke-width="2"/>
+<rect x="1044.0" y="224" width="244" height="94" rx="8" fill="#FFFFFF" stroke="#137770" stroke-width="1.7"/>
+<text x="1166" y="265" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#137770">条件笔画校正</text>
+<text x="1166" y="299" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#40556B">按先验比调整并归一化</text>
+<polyline points="1288,271 1340,271" fill="none" stroke="#40556B" stroke-width="2.6" stroke-dasharray="none"/>
+<polygon points="1340,271 1327.2167548356276,276.70864634283396 1327.2167548356276,265.29135365716604" fill="#40556B"/>
+<circle cx="1367" cy="271" r="26" fill="#137770" stroke="#137770" stroke-width="2"/>
+<text x="1367" y="282" fill="#FFFFFF" font-family="Times New Roman" font-style="italic" font-size="35" text-anchor="middle">C</text>
+<polyline points="1393,271 1490,271 1490,300" fill="none" stroke="#40556B" stroke-width="2.6" stroke-dasharray="none"/>
+<polygon points="1490,300 1484.291353657166,287.2167548356277 1495.708646342834,287.2167548356277" fill="#40556B"/>
+<text x="1444" y="254" fill="#137770" font-family="Times New Roman" font-style="italic" font-size="29" text-anchor="middle">1 − g</text>
+<polyline points="995,271 995,383 1490,383 1490,352" fill="none" stroke="#40556B" stroke-width="2.6" stroke-dasharray="none"/>
+<polygon points="1490,352 1495.708646342834,364.7832451643723 1484.291353657166,364.7832451643723" fill="#40556B"/>
+<text x="1240" y="369" fill="#137770" font-family="Times New Roman" font-style="italic" font-size="30" text-anchor="middle">g</text>
+<circle cx="1490" cy="326" r="25" fill="#FFFFFF" stroke="#137770" stroke-width="2"/>
+<text x="1490" y="337" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="34" font-weight="700" fill="#137770">+</text>
+<polyline points="1515,326 1598,326 1598,445 1334,445 1334,635" fill="none" stroke="#40556B" stroke-width="2.6" stroke-dasharray="none"/>
+<polygon points="1334,635 1328.291353657166,622.2167548356277 1339.708646342834,622.2167548356276" fill="#40556B"/>
+<text x="1440" y="431" fill="#137770" font-family="Times New Roman" font-style="italic" font-size="30" text-anchor="middle">(1 − g) C + g B</text>
+<rect x="65" y="603" width="16" height="16" rx="2" fill="#AE96C8" stroke="none" stroke-width="1.7"/>
+<rect x="65" y="622" width="16" height="16" rx="2" fill="#C3ACD9" stroke="none" stroke-width="1.7"/>
+<rect x="65" y="641" width="16" height="16" rx="2" fill="#725093" stroke="none" stroke-width="1.7"/>
+<rect x="65" y="660" width="16" height="16" rx="2" fill="#E8DFF4" stroke="none" stroke-width="1.7"/>
+<rect x="84" y="603" width="16" height="16" rx="2" fill="#D7CAE8" stroke="none" stroke-width="1.7"/>
+<rect x="84" y="622" width="16" height="16" rx="2" fill="#E8DFF4" stroke="none" stroke-width="1.7"/>
+<rect x="84" y="641" width="16" height="16" rx="2" fill="#C3ACD9" stroke="none" stroke-width="1.7"/>
+<rect x="84" y="660" width="16" height="16" rx="2" fill="#D7CAE8" stroke="none" stroke-width="1.7"/>
+<rect x="103" y="603" width="16" height="16" rx="2" fill="#967CB6" stroke="none" stroke-width="1.7"/>
+<rect x="103" y="622" width="16" height="16" rx="2" fill="#D7CAE8" stroke="none" stroke-width="1.7"/>
+<rect x="103" y="641" width="16" height="16" rx="2" fill="#AE96C8" stroke="none" stroke-width="1.7"/>
+<rect x="103" y="660" width="16" height="16" rx="2" fill="#C3ACD9" stroke="none" stroke-width="1.7"/>
+<rect x="122" y="603" width="16" height="16" rx="2" fill="#E8DFF4" stroke="none" stroke-width="1.7"/>
+<rect x="122" y="622" width="16" height="16" rx="2" fill="#C3ACD9" stroke="none" stroke-width="1.7"/>
+<rect x="122" y="641" width="16" height="16" rx="2" fill="#D7CAE8" stroke="none" stroke-width="1.7"/>
+<rect x="122" y="660" width="16" height="16" rx="2" fill="#E8DFF4" stroke="none" stroke-width="1.7"/>
+<rect x="141" y="603" width="16" height="16" rx="2" fill="#725093" stroke="none" stroke-width="1.7"/>
+<rect x="141" y="622" width="16" height="16" rx="2" fill="#E8DFF4" stroke="none" stroke-width="1.7"/>
+<rect x="141" y="641" width="16" height="16" rx="2" fill="#967CB6" stroke="none" stroke-width="1.7"/>
+<rect x="141" y="660" width="16" height="16" rx="2" fill="#D7CAE8" stroke="none" stroke-width="1.7"/>
+<rect x="160" y="603" width="16" height="16" rx="2" fill="#C3ACD9" stroke="none" stroke-width="1.7"/>
+<rect x="160" y="622" width="16" height="16" rx="2" fill="#D7CAE8" stroke="none" stroke-width="1.7"/>
+<rect x="160" y="641" width="16" height="16" rx="2" fill="#E8DFF4" stroke="none" stroke-width="1.7"/>
+<rect x="160" y="660" width="16" height="16" rx="2" fill="#C3ACD9" stroke="none" stroke-width="1.7"/>
+<text x="122" y="718" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#725093">冻结标注</text>
+<text x="122" y="750" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#172D46">DeepSeek / 千问</text>
+<polyline points="186,641 224,641 224,614 279,614" fill="none" stroke="#40556B" stroke-width="2.6" stroke-dasharray="none"/>
+<polygon points="279,614 266.2167548356277,619.708646342834 266.2167548356277,608.291353657166" fill="#40556B"/>
+<polyline points="224,641 224,755 279,755" fill="none" stroke="#40556B" stroke-width="2.6" stroke-dasharray="none"/>
+<polygon points="279,755 266.2167548356277,760.708646342834 266.2167548356277,749.291353657166" fill="#40556B"/>
+<circle cx="224" cy="641" r="4" fill="#40556B" stroke="#40556B" stroke-width="2"/>
+<rect x="280.0" y="567" width="276" height="94" rx="8" fill="#FFFFFF" stroke="#725093" stroke-width="1.7"/>
+<text x="418" y="608" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#725093">稀有组合补分</text>
+<text x="418" y="642" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#40556B">症状频率与组合支持度</text>
+<rect x="280.0" y="708" width="276" height="94" rx="8" fill="#FFFFFF" stroke="#725093" stroke-width="1.7"/>
+<text x="418" y="749" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#725093">现代语义匹配</text>
+<text x="418" y="783" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#40556B">单症状与 36 个共现主题</text>
+<polyline points="556,614 633,614" fill="none" stroke="#40556B" stroke-width="2.6" stroke-dasharray="none"/>
+<polygon points="633,614 620.2167548356277,619.708646342834 620.2167548356277,608.291353657166" fill="#40556B"/>
+<circle cx="660" cy="614" r="26" fill="#725093" stroke="#725093" stroke-width="2"/>
+<text x="660" y="625" fill="#FFFFFF" font-family="Times New Roman" font-style="italic" font-size="35" text-anchor="middle">R</text>
+<polyline points="556,755 633,755" fill="none" stroke="#40556B" stroke-width="2.6" stroke-dasharray="none"/>
+<polygon points="633,755 620.2167548356277,760.708646342834 620.2167548356277,749.291353657166" fill="#40556B"/>
+<circle cx="660" cy="755" r="26" fill="#725093" stroke="#725093" stroke-width="2"/>
+<text x="660" y="766" fill="#FFFFFF" font-family="Times New Roman" font-style="italic" font-size="35" text-anchor="middle">M</text>
+<polyline points="686,755 926,755" fill="none" stroke="#40556B" stroke-width="2.6" stroke-dasharray="none"/>
+<polygon points="926,755 913.2167548356277,760.708646342834 913.2167548356277,749.291353657166" fill="#40556B"/>
+<circle cx="952" cy="755" r="25" fill="#FFFFFF" stroke="#725093" stroke-width="2"/>
+<text x="952" y="766" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="34" font-weight="700" fill="#725093">×</text>
+<rect x="758" y="649" width="388" height="60" rx="7" fill="#EDE5F6" stroke="#725093" stroke-width="1.7"/>
+<text x="952" y="687" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#725093">偏移概率 g 与现代用语倾向</text>
+<polyline points="952,709 952,729" fill="none" stroke="#725093" stroke-width="2.6" stroke-dasharray="8 6"/>
+<polygon points="952,729 946.291353657166,716.2167548356277 957.708646342834,716.2167548356276" fill="#725093"/>
+<text x="993" y="736" fill="#725093" font-family="Times New Roman" font-style="italic" font-size="30" text-anchor="middle">w</text>
+<polyline points="686,614 1232,614 1232,660 1308,660" fill="none" stroke="#40556B" stroke-width="2.6" stroke-dasharray="none"/>
+<polygon points="1308,660 1295.2167548356276,665.708646342834 1295.2167548356276,654.291353657166" fill="#40556B"/>
+<polyline points="977,755 1334,755 1334,686" fill="none" stroke="#40556B" stroke-width="2.6" stroke-dasharray="none"/>
+<polygon points="1334,686 1339.708646342834,698.7832451643724 1328.291353657166,698.7832451643723" fill="#40556B"/>
+<text x="1101" y="740" fill="#725093" font-family="Times New Roman" font-style="italic" font-size="30" text-anchor="middle">w M</text>
+<circle cx="1334" cy="660" r="25" fill="#FFFFFF" stroke="#A44D24" stroke-width="2"/>
+<text x="1334" y="671" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="34" font-weight="700" fill="#A44D24">+</text>
+<polyline points="1359,660 1430,660" fill="none" stroke="#40556B" stroke-width="2.6" stroke-dasharray="none"/>
+<polygon points="1430,660 1417.2167548356276,665.708646342834 1417.2167548356276,654.291353657166" fill="#40556B"/>
+<circle cx="1457" cy="660" r="26" fill="#A44D24" stroke="#A44D24" stroke-width="2"/>
+<text x="1457" y="671" fill="#FFFFFF" font-family="Times New Roman" font-style="italic" font-size="35" text-anchor="middle">S</text>
+<polyline points="1483,660 1546,660" fill="none" stroke="#40556B" stroke-width="2.6" stroke-dasharray="none"/>
+<polygon points="1546,660 1533.2167548356276,665.708646342834 1533.2167548356276,654.291353657166" fill="#40556B"/>
+<rect x="1562" y="601" width="97" height="16" rx="3" fill="#AA532B" stroke="none" stroke-width="1.7"/>
+<rect x="1562" y="626" width="81" height="16" rx="3" fill="#C77343" stroke="none" stroke-width="1.7"/>
+<rect x="1562" y="651" width="67" height="16" rx="3" fill="#DA895C" stroke="none" stroke-width="1.7"/>
+<rect x="1562" y="676" width="52" height="16" rx="3" fill="#E3A37B" stroke="none" stroke-width="1.7"/>
+<rect x="1562" y="701" width="39" height="16" rx="3" fill="#EAB797" stroke="none" stroke-width="1.7"/>
+<text x="1457" y="718" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#A44D24">805 维得分</text>
+<text x="1410" y="813" fill="#A44D24" font-family="Times New Roman" font-style="italic" font-size="26" text-anchor="middle">S = (1 − g) C + g B + R + w M</text>
+<text x="1610" y="751" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="28" font-weight="700" fill="#A44D24">Top-5</text>
+<text x="1610" y="784" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#172D46">药材编号</text>
+</svg>
