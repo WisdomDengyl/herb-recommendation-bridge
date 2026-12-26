@@ -1,0 +1,30 @@
+# Local inputs, frozen data derived from the official vocabulary, and predictions
+/local/
+/outputs/
+/data/
+/features/
+/result_bridge/
+/bridge_model/llm_features.json
+/bridge_model/bridge/vocabulary.json
+/bridge_model/bridge/topics.json
+/bridge_model/bridge/groups.json
+*.csv
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.zip
+
+# Python, editors, and local credentials
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.conda/
+.vscode/
+.idea/
+.env
+.env.*
+*.pem
+*.key
